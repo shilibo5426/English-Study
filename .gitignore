@@ -1,0 +1,24 @@
+# macOS 系统文件（最重要）
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.fseventsd
+.Trashes
+.VolumeIcon.icns
+Temporary Items
+.apdisk
+.DocumentRevisions-V100
+
+# Obsidian 常见忽略（避免跨设备冲突，保留核心配置）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/app.json               # 有时也忽略，看个人需求
+.obsidian/themes/                # 如果不希望同步主题
+.obsidian/snippets/              # 如果不希望同步 CSS 片段
+.trash/
+.DS_Store                        # 重复保险
+
+# Claude 相关（可选，如果你不希望同步 Claude 的项目配置）
+.claude/                         # 如果整个 Claude 配置不需共享
